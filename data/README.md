@@ -1,0 +1,1 @@
+Colocar aquí `cartografia.geojson` en WGS84 para cargar una capa cartográfica real offline. No se incluye un archivo real ni un DEM. Conservar atribuciones del proveedor. El relieve y las rutas de simulación siguen siendo sintéticos.
